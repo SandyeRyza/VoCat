@@ -639,3 +639,21 @@ See [LICENSE](LICENSE).
    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=mengmengcode/vocat&type=date&legend=top-left" />
  </picture>
 </a>
+
+
+## Quick Start
+
+Get VoCat up and running in under 5 minutes:
+
+```bash
+# Clone
+git clone https://github.com/SandyeRyza/VoCat.git && cd VoCat
+
+# Build
+./mvnw package -DskipTests
+
+# Run
+java -jar target/VoCat.jar
+```
+
+Open http://localhost:8080 in your browser. Done!
